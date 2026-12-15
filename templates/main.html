@@ -12,7 +12,7 @@
       document.documentElement.classList.add('intro');
     }
   </script>
-  <link rel="stylesheet" href="/static/styles.css?v=1.1">
+  <link rel="stylesheet" href="/static/styles.css?v=1.2">
   <link rel="icon" media="(prefers-color-scheme: light)"
       href="{{ url_for('static', filename='tichustats/TichuStatsIconV5-iOS-Default-128@1x.png') }}">
   <link rel="icon" media="(prefers-color-scheme: dark)"
@@ -49,6 +49,7 @@
               data-small-src="{{ url_for('static', filename='tichustats/TichuStatsIconV5-iOS-Default-256@1x.png') }}"
               alt="TichuStats Logo" class="landing-logo" />
         </picture>
+
         {% if lang == "de" %}
           <p class="landing-icon-subtitle">TichuStats</p>
         {% elif lang == "el" %}
@@ -98,23 +99,43 @@
   <div class="phone-row-wrapper">
     <div class="phone-row">
       <div class="phone-frame build-in-iphone">
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.play.add.jpeg') }}" class="content-img">
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/iphone.play.add.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/1.new.jpeg') }}" class="content-img">
+        </picture>
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone-down">
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.stats.general.jpeg') }}" class="content-img">
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/iphone.stats.general.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/2.new.jpeg') }}" class="content-img">
+        </picture>
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone">
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.play.general.jpeg') }}" class="content-img">
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/iphone.play.general.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/3.new.jpeg') }}" class="content-img">
+        </picture>
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone-down">
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.history.general.jpeg') }}" class="content-img">
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/iphone.history.general.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/4.new.jpeg') }}" class="content-img">
+        </picture>
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone">
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.widgets.homescreen.jpeg') }}" class="content-img">
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/iphone.widgets.homescreen.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5.new.jpeg') }}" class="content-img">
+        </picture>
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
     </div>
@@ -230,27 +251,47 @@
     <div class="devices-container">
       <div class="devices-item build-in" style="transition-delay: 0ms;">
         <div class="devices-item-icon">
-          <img src="{{ url_for('static', filename='symbols/iphone.png') }}">
+          <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="{{ url_for('static', filename='symbols/iphone-dark.png') }}">
+            <img src="{{ url_for('static', filename='symbols/iphone-default.png') }}"
+              alt="Tichu" />
+          </picture>
         </div>
         <h3 class="devices-item-label">iPhone</h3>
       </div>
 
       <div class="devices-item build-in" style="transition-delay: 100ms;">
         <div class="devices-item-icon">
-          <img src="{{ url_for('static', filename='symbols/ipad.png') }}">
+          <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="{{ url_for('static', filename='symbols/ipad-dark.png') }}">
+            <img src="{{ url_for('static', filename='symbols/ipad-default.png') }}"
+              alt="Tichu" />
+          </picture>
         </div>
         <h3 class="devices-item-label">iPad</h3>
       </div>
 
       <div class="devices-item build-in" style="transition-delay: 200ms;">
         <div class="devices-item-icon-disabled">
-          <img src="{{ url_for('static', filename='symbols/android.png') }}">
+          <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="{{ url_for('static', filename='symbols/android-dark.png') }}"> 
+            <img src="{{ url_for('static', filename='symbols/android-default.png') }}"
+              alt="Tichu" />
+          </picture>
         </div>
-        <h3 class="devices-item-label-disabled">Android</h3>
+        <h3 class="devices-item-label-disabled">Android (coming soon)</h3>
       </div>
       <div class="devices-item build-in" style="transition-delay: 300ms;">
         <div class="devices-item-icon">
-          <img src="{{ url_for('static', filename='symbols/vision.png') }}">
+          <picture>
+            <source media="(prefers-color-scheme: dark)"
+                srcset="{{ url_for('static', filename='symbols/vision-dark.png') }}">
+            <img src="{{ url_for('static', filename='symbols/vision-default.png') }}"
+              alt="Tichu" />
+          </picture>
         </div>
         <h3 class="devices-item-label">Vision Pro</h3>
       </div>
@@ -473,17 +514,25 @@
 {% endif %}
 
 <script>
-  // Intro animation 
+  // Intro animation
   (function () {
     const root = document.documentElement;
     const logo = document.querySelector('.landing-logo');
+    const picture = logo && logo.closest('picture');
+    const source = picture && picture.querySelector('source');
     const copy = document.querySelector('.landing-hero-copy');
     const done = () => root.classList.remove('intro');
 
-    
     const smallSrc = logo && logo.dataset.smallSrc;
-    const useSmallIcon = () => { if (smallSrc) logo.src = smallSrc; };
-    if (smallSrc) new Image().src = smallSrc; // preload so the switch is instant
+    const smallSrcset = source && source.dataset.smallSrcset;
+
+    const useSmallIcon = () => {
+      if (smallSrc) logo.src = smallSrc;                      // light mode
+      if (source && smallSrcset) source.srcset = smallSrcset; // dark mode
+    };
+
+    // preload so the switch is instant
+    [smallSrc, smallSrcset].forEach(u => { if (u) new Image().src = u; });
 
     if (!root.classList.contains('intro')) { useSmallIcon(); return; }
     if (!logo || !copy || window.scrollY > 0) { useSmallIcon(); done(); return; }
@@ -492,28 +541,45 @@
       const vw = window.innerWidth;
       const vh = window.innerHeight;
       const navH = (document.querySelector('nav') || {}).offsetHeight || 0;
-      const r = logo.getBoundingClientRect();
-
-      // Offset 
-      const dx = vw / 2 - (r.left + r.width / 2);
-      const dy = navH + (vh - navH) / 2 - (r.top + r.height / 2);
-      const s = Math.min(4, (vw * 0.55) / r.width);
-      const big = `translate(${dx}px, ${dy}px) scale(${s})`;
 
       const ease = 'cubic-bezier(0.65, 0, 0.25, 1)';
       const HOLD = 600;   // big icon rests in the center
       const MOVE = 1100;  // icon shrinks into place, text slides up
       const moveStart = HOLD;
 
-      logo.animate([
-        { transform: big },
-        { transform: 'none' }
-      ], { duration: MOVE, delay: HOLD, easing: ease, fill: 'backwards' })
-        .finished.then(useSmallIcon);
+      const r = logo.getBoundingClientRect();
+      const cs = getComputedStyle(logo);
+      const ml = parseFloat(cs.marginLeft), mb = parseFloat(cs.marginBottom);
 
-      // Title, subtitle and store buttons come up from the bottom 
+      const dx = vw / 2 - (r.left + r.width / 2);
+      const dy = navH + (vh - navH) / 2 - (r.top + r.height / 2);
+      const s = Math.min(4, (vw * 0.55) / r.width);
+      const extra = r.width * (s - 1);
+
+      // Lay the logo out big, then shrink it with a transform so it stays sharp
+      Object.assign(logo.style, {
+        width: r.width * s + 'px',
+        height: r.height * s + 'px',
+        maxWidth: 'none',
+        marginLeft: (ml - extra / 2) + 'px',
+        marginTop: (-extra / 2) + 'px',
+        marginBottom: (mb - extra / 2) + 'px',
+      });
+
+      const anim = logo.animate([
+        { transform: `translate(${dx}px, ${dy}px) scale(1)` },
+        { transform: `scale(${1 / s})` }
+      ], { duration: MOVE, delay: HOLD, easing: ease, fill: 'both' });
+
+      anim.finished.then(() => {
+        logo.removeAttribute('style');  // back to the normal 90px layout
+        useSmallIcon();                 // swap to the 256px image
+        anim.cancel();
+      });
+
+      // Title, subtitle and store buttons come up from the bottom
       const textEls = [...copy.children]
-        .filter(el => el !== logo && !el.classList.contains('landing-icon-subtitle'));
+        .filter(el => el !== picture && el !== logo && !el.classList.contains('landing-icon-subtitle'));
       if (textEls.length) {
         const off = Math.max(vh - textEls[0].getBoundingClientRect().top, 200);
         textEls.forEach(el => {
@@ -538,16 +604,15 @@
         );
       }
 
-    
       done();
     }
 
-    // Wait for the icon to load (max 800ms) 
+    // Wait for the icon to load (max 800ms)
     const ready = logo.decode ? logo.decode().catch(() => {}) : Promise.resolve();
     Promise.race([ready, new Promise(r => setTimeout(r, 800))]).then(start);
   })();
 
-  
+
 let lastScrollY = window.scrollY;
 
 const observer = new IntersectionObserver((entries) => {
