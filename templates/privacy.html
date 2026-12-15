@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{% if lang == "de" %}Datenschutzerklärung{% elif lang == "el" %}Πολιτική απορρήτου{% else %}Privacy Policy{% endif %} - TichuStats</title>
   <link rel="stylesheet" href="/static/styles.css?v=1.0">
-  <link rel="icon" href="{{ url_for('static', filename='TichuStatsIconV5-iOS-Default-128@1x.png') }}">
+  <link rel="icon" media="(prefers-color-scheme: light)"
+      href="{{ url_for('static', filename='tichustats/TichuStatsIconV5-iOS-Default-128@1x.png') }}">
+  <link rel="icon" media="(prefers-color-scheme: dark)"
+        href="{{ url_for('static', filename='tichustats/TichuStatsIconV5-iOS-Dark-128@1x.png') }}">
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='TichuStatsIconV5-iOS-Default-128@1x.png') }}">
 </head>
 <body>
