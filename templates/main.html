@@ -243,7 +243,25 @@
       {% else %}
         <p class="tile-desc">Keep a detailed score of your Tichu games. Players can enter scores from any device, and you can edit or delete rounds at any time, even after the game is finished.</p>
       {% endif%}
-        <img src="{{ url_for('static', filename='content/iPhone/iphone.play.3.png') }}" class="tile-image">
+        {% if lang == "de" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/12_dark_de.png') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/12_default_de.png') }}" class="tile-image-stats">
+        </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/12_dark_el.png') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/12_default_el.png') }}" class="tile-image-stats">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/12_dark_en.png') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/12_default_en.png') }}" class="tile-image-stats">
+        </picture>
+      {% endif%}
       </div>
 
       <div class="tile tile-half tile-rounded  build-in">
