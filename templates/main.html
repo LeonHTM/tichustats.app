@@ -99,43 +99,113 @@
   <div class="phone-row-wrapper">
     <div class="phone-row">
       <div class="phone-frame build-in-iphone">
+      {% if lang == "de" %}
         <picture>
             <source media="(prefers-color-scheme: dark)"
-          srcset="{{ url_for('static', filename='content/iPhone/iphone.play.add.jpeg') }}">
-            <img src="{{ url_for('static', filename='content/iPhone/1.new.jpeg') }}" class="content-img">
+          srcset="{{ url_for('static', filename='content/iPhone/5_dark_de.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_de.jpeg') }}" class="content-img">
         </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/5_dark_el.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_el.jpeg') }}" class="content-img">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/_dark_en.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_en.jpeg') }}" class="content-img">
+        </picture>
+      {% endif%}
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone-down">
+        {% if lang == "de" %}
         <picture>
             <source media="(prefers-color-scheme: dark)"
-          srcset="{{ url_for('static', filename='content/iPhone/iphone.stats.general.jpeg') }}">
-            <img src="{{ url_for('static', filename='content/iPhone/2.new.jpeg') }}" class="content-img">
+          srcset="{{ url_for('static', filename='content/iPhone/3_dark_de.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_de.jpeg') }}" class="content-img">
         </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/3_dark_el.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_el.jpeg') }}" class="content-img">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/3_dark_en.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/5_default_en.jpeg') }}" class="content-img">
+        </picture>
+      {% endif%}
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone">
+        {% if lang == "de" %}
         <picture>
             <source media="(prefers-color-scheme: dark)"
-          srcset="{{ url_for('static', filename='content/iPhone/iphone.play.general.jpeg') }}">
-            <img src="{{ url_for('static', filename='content/iPhone/3.new.jpeg') }}" class="content-img">
+          srcset="{{ url_for('static', filename='content/iPhone/1_dark_de.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/1_default_de.jpeg') }}" class="content-img">
         </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/1_dark_el.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/1_default_el.jpeg') }}" class="content-img">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/1_dark_en.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/1_default_en.jpeg') }}" class="content-img">
+        </picture>
+      {% endif%}
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone-down">
+        {% if lang == "de" %}
         <picture>
             <source media="(prefers-color-scheme: dark)"
-          srcset="{{ url_for('static', filename='content/iPhone/iphone.history.general.jpeg') }}">
-            <img src="{{ url_for('static', filename='content/iPhone/4.new.jpeg') }}" class="content-img">
+          srcset="{{ url_for('static', filename='content/iPhone/2_dark_de.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/2_default_de.jpeg') }}" class="content-img">
         </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/2_dark_el.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/2_default_el.jpeg') }}" class="content-img">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/2_dark_en.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/2_default_en.jpeg') }}" class="content-img">
+        </picture>
+      {% endif%}
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
       <div class="phone-frame build-in-iphone">
+        {% if lang == "de" %}
         <picture>
             <source media="(prefers-color-scheme: dark)"
-          srcset="{{ url_for('static', filename='content/iPhone/iphone.widgets.homescreen.jpeg') }}">
-            <img src="{{ url_for('static', filename='content/iPhone/5.new.jpeg') }}" class="content-img">
+          srcset="{{ url_for('static', filename='content/iPhone/7_dark_de.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/7_default_de.jpeg') }}" class="content-img">
         </picture>
+      {% elif lang == "el" %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/7_dark_el.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/7_default_el.jpeg') }}" class="content-img">
+        </picture>
+      {% else %}
+        <picture>
+            <source media="(prefers-color-scheme: dark)"
+          srcset="{{ url_for('static', filename='content/iPhone/7_dark_en.jpeg') }}">
+            <img src="{{ url_for('static', filename='content/iPhone/7_default_en.jpeg') }}" class="content-img">
+        </picture>
+      {% endif%}
         <img src="{{ url_for('static', filename='frames/iPhone.png') }}" class="frame-img">
       </div>
     </div>
