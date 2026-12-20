@@ -659,7 +659,7 @@ main {
   margin-bottom: -25%;
   display: flex;
   justify-content: center;
-  box-shadow: var(--shadow-elevated);
+  filter: drop-shadow(var(--shadow-elevated));
 }
 
 @media (max-width: 768px) {
